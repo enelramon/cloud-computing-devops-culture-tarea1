@@ -1,5 +1,3 @@
-#• Escribid un script que copie un archivo sobre otro, garantizando que solo reciba dos parámetros.
-
 #!/bin/bash
 
 # Integrantes
